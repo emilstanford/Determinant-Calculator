@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Determinant Calculator/Determinant Calculator.vcxproj" />
+  <Project Path="Determinant Calculator/Determinant Calculator.vcxproj" Id="325176da-df56-45db-a216-cfa25c72e859" />
 </Solution>
