@@ -11,6 +11,13 @@ void GetInput(int& num)
 	cout << "========== Matrix Dimensions ==========" << endl << endl;
 	cout << "Enter number of rows/columns: ";
 	cin >> num;
+	while (num < 1 || num > 3)
+	{
+		cin.clear();
+		cin.ignore();
+		cout << endl << "Please input a value between 1 and 3: ";
+		cin >> num;
+	}
 	cout << endl;
 }
 
