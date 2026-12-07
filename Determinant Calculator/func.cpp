@@ -70,10 +70,6 @@ double SolveDeterminant(int num, vector<vector<double>>& matrix)
 		det = Solve3x3(matrix);
 		return det;
 	}
-	case 4:
-	{
-		//FIXME add 4x4 functionality
-	}
 	default:
 		break;
 	}

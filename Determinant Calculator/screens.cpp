@@ -10,34 +10,11 @@ void MainMenu()
 	ClearScreen();
 	int choice = 0;
 	cout << "========== Matrix Calculator ==========" << endl;
-	cout << "         Press (1-3) to begin" << endl << endl;
-	cout << "1. Determinant" << endl;
-	cout << "2. XXX" << endl;
-	cout << "3. Exit" << endl << endl;
+	cout << "         Press start to begin" << endl << endl;
 	cout << "> ";
 
-	cin >> choice;
-
-	switch (choice)
-	{
-	case 1:
-	{
-		DetCalc();
-		break;
-	}
-	case 2:
-	{
-		break;
-	}
-	case 3:
-	{
-		break;
-	}
-	default:
-	{
-		return;
-	}
-	}
+	cin.get();
+	DetCalc();
 
 	return;
 }
@@ -45,10 +22,9 @@ void MainMenu()
 int ExitOptions()
 {
 	int choice = 0;
-	cout << endl << endl;
-	cout << "1. Return to main menu" << endl;
-	cout << "2. Solve another" << endl;
-	cout << "3. Quit" << endl << endl;
+	cout << endl;
+	cout << "1. Solve another" << endl;
+	cout << "2. Quit" << endl << endl;
 	cout << "> ";
 
 	cin >> choice;
@@ -57,20 +33,17 @@ int ExitOptions()
 	{
 		case 1:
 		{
-			MainMenu();
+			return choice;
 			break;
 		}
 		case 2:
 		{
 			return choice;
-		}
-		case 3:
-		{
-			return choice;
+			break;
 		}
 		default:
 		{
-			return 3;
+			return 2;
 		}
 	}
 }
@@ -89,6 +62,6 @@ void DetCalc()
 
 	int choice = ExitOptions();
 
-	if (choice == 2) DetCalc();
+	if (choice == 1) DetCalc();
 	else return;
 }
